@@ -35,3 +35,4 @@ python3 main.py
 
 MIT
 # Test commit from NishantClaw Bot
+# Updated bot email
