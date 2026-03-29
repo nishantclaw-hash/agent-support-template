@@ -1,0 +1,19 @@
+name: Deploy to Render
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Deploy to Render
+        uses: johnbeynon/render-deploy-action@v0.0.12
+        with:
+          service-id: ${{ secrets.RENDER_SERVICE_ID }}
+          api-token: rnd_3BIwt8ZLEGtSfV4AIvbsWL8H24hO
+          github-token: ${{ secrets.GITHUB_TOKEN }}
